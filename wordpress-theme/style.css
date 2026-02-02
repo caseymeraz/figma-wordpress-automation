@@ -1,0 +1,54 @@
+/*
+Theme Name: Juris Base Theme
+Theme URI: https://jurisdigital.com
+Description: Base WordPress block theme for Juris Digital client sites with design system tokens and reusable component library.
+Version: 1.0.0
+Author: Juris Digital
+Author URI: https://jurisdigital.com
+License: Proprietary
+License URI: https://jurisdigital.com
+Text Domain: juris-base-theme
+Tags: block-theme, full-site-editing, design-system
+Requires at least: 6.4
+Tested up to: 6.5
+Requires PHP: 8.0
+*/
+
+/*
+ * This is a block theme - all styling is managed via theme.json
+ * Additional custom styles can be added below
+ */
+
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+/* Utility Classes */
+.gradient-text {
+    background: linear-gradient(135deg, #6FFF2C, #14EEEE);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #6FFF2C, #14EEEE);
+}
+
+/* Custom Block Styles */
+.wp-block-group.has-jd-gradient-background {
+    background: linear-gradient(135deg, #6FFF2C 0%, #14EEEE 100%);
+}
+
+/* Accessibility */
+.screen-reader-text {
+    border: 0;
+    clip: rect(1px, 1px, 1px, 1px);
+    clip-path: inset(50%);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+    word-wrap: normal !important;
+}
